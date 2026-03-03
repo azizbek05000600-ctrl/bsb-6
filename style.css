@@ -1,0 +1,79 @@
+/* Umumiy dizayn */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #0b0d17; /* Kosmos rangi */
+    color: white;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 2px solid #1e90ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #1e90ff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+h1, h2 {
+    color: #1e90ff;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8em;
+    border-top: 1px solid #333;
+}
+img{
+    width: 500px;
+    height: 500px;
+}
+.a{
+    cursor: pointer;
+    width: 100px;
+    height: 30px;
+    text-align: center;
+    
+    border-radius: 20px;
+    color: #1383f3;
+    background-color: #D6FFFF;
+    text-decoration: solid;
+}
+.a:hover{
+    cursor: pointer;
+    width: 100px;
+    height: 30px;
+    text-align: center;
+   
+    border-radius: 20px;
+    color: white;
+    background-color: #1e90ff;
+    text-decoration: solid; 
+}
